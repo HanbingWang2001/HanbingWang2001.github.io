@@ -55,27 +55,27 @@ communication courses,  -->
 **Hanbing Wang**, Bingheng Li, Jingzhe Liu, Daochen Zha, Chun How Tan, Xin Liu, Jiliang Tang, Huiji Gao, Sanjeev Katariya, Stephanie Moyerman.<br>
 WSDM 2027.
 
-**An Embarrassingly Simple Graph Heuristic Reveals Shortcut-Solvable Benchmarks for Sequential Recommendation**<br>
+[**An Embarrassingly Simple Graph Heuristic Reveals Shortcut-Solvable Benchmarks for Sequential Recommendation**](https://arxiv.org/abs/2605.07125)<br>
 Haoyu Han, Li Ma, **Hanbing Wang**, Bingheng Li, Daochen Zha, Chun How Tan, Huiji Gao, Xin Liu, Stephanie Moyerman, Sanjeev Katariya, Hui Liu, Jiliang Tang.<br>
 NeurIPS 2026.
 
-**Beyond Fixed Depths and Widths: Optimizing Textual Decoding Tries in LLM-based Generative Recommendation**<br>
+[**Beyond Fixed Depths and Widths: Optimizing Textual Decoding Tries in LLM-based Generative Recommendation**](https://arxiv.org/abs/2607.16633)<br>
 Jingzhe Liu, **Hanbing Wang**, Jiliang Tang, Liam Collins, Tong Zhao, Neil Shah, Mingxuan Ju.<br>
 RecSys 2026.
 
-**Rethinking Large Language Model Architectures for Sequential Recommendations**<br>
+[**Rethinking Large Language Model Architectures for Sequential Recommendations**](https://aclanthology.org/2025.ijcnlp-long.180/)<br>
 **Hanbing Wang**, Xiaorui Liu, Wenqi Fan, Xiangyu Zhao, Venkataramana Kini, Devendra Yadav, Fei Wang, Zhen Wen, Jiliang Tang, Hui Liu.<br>
 AACL 2025.
 
-**Graph Enhanced Prompt Learning for Cross Domain Contract Element Extraction**<br>
+[**Graph Enhanced Prompt Learning for Cross Domain Contract Element Extraction**](https://doi.org/10.1145/3715100)<br>
 Zihan Wang, **Hanbing Wang**, Pengjie Ren, Zhumin Chen, Maarten De Rijke, Zhaochun Ren.<br>
 ACM Transactions on Information Systems (TOIS 2024).
 
-**Improving Implicit Feedback Based Recommendation through Multi Behavior Alignment**<br>
+[**Improving Implicit Feedback Based Recommendation through Multi Behavior Alignment**](https://arxiv.org/abs/2305.05585)<br>
 Xin Xin, Xiangyuan Liu, **Hanbing Wang**, Pengjie Ren, Zhumin Chen, Jiahuan Lei, Xinlei Shi, Hengliang Luo, Joemon M Jose, Maarten De Rijke, Zhaochun Ren.<br>
 SIGIR 2023.
 
-**On the User Behavior Leakage from Recommender System Exposure**<br>
+[**On the User Behavior Leakage from Recommender System Exposure**](https://arxiv.org/abs/2210.08435)<br>
 Xin Xin, Jiyuan Yang, **Hanbing Wang**, Jun Ma, Pengjie Ren, Hengliang Luo, Xinlei Shi, Zhumin Chen, Zhaochun Ren.<br>
 ACM Transactions on Information Systems (TOIS 2023).
 
