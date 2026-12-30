@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-Hi there! I'm a first year Ph.D. student of Department of Computer Science and Engineering at Michigan State University, advised by [Jiliang Tang](https://cse.msu.edu/~tangjili/) and [Hui Liu](https://www.egr.msu.edu/people/profile/liuhui7). Before joining DSE Lab, I was an RA at [Information Retrieval Lab](https://ir.sdu.edu.cn/index.htm) in SDU, working with [Zhaochun Ren](https://ir.sdu.edu.cn/~zhaochunren/), [Pengjie Ren](https://pengjieren.github.io/) and [Xin Xin](https://xinxin-me.github.io/).
+Hi there! I'm a fourth-year Ph.D. student of Department of Computer Science and Engineering at Michigan State University, advised by [Jiliang Tang](https://cse.msu.edu/~tangjili/) and [Hui Liu](https://www.egr.msu.edu/people/profile/liuhui7). Before joining DSE Lab, I was an RA at [Information Retrieval Lab](https://ir.sdu.edu.cn/index.htm) in SDU, working with [Zhaochun Ren](https://ir.sdu.edu.cn/~zhaochunren/), [Pengjie Ren](https://pengjieren.github.io/) and [Xin Xin](https://xinxin-me.github.io/).
 
 <!-- Hi there! I'm a final year B.E. student of Electrical Engineering at ChongXin College(崇新学堂), Shandong University(SDU) and expected to graduate in June 2023. I joined [Information Retrieval Lab](https://ir.sdu.edu.cn/index.htm) in SDU a year ago, working with [Zhaochun Ren(任昭春)](https://ir.sdu.edu.cn/~zhaochunren/), [Pengjie Ren(任鹏杰)](https://pengjieren.github.io/) and [Xin Xin(辛鑫)](https://xinxin-me.github.io/). -->
 
@@ -47,48 +47,51 @@ communication courses,  -->
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 <!-- <div class='paper-box-image'><div><div class="badge">TOIS 2023</div><img src='images/publications/tois23.png' alt="sym" width="100%"></div></div> -->
-# 📝 Publications 
+# 📝 Publications
 
-<!-- <div class='paper-box'> -->
-<div class='paper-box-text' markdown="1">
+## Peer-Reviewed Publications
 
-**Rethinking Large Language Model Architectures for Sequential Recommendations**
+**Bridging Collaborative-Semantic and Training-Inference Gaps in Generative Recommendation**<br>
+**Hanbing Wang**, Bingheng Li, Jingzhe Liu, Daochen Zha, Chun How Tan, Xin Liu, Jiliang Tang, Huiji Gao, Sanjeev Katariya, Stephanie Moyerman.<br>
+WSDM 2027.
 
-*Hanbing Wang, Xiaorui Liu, Wenqi Fan, Xiangyu Zhao, Venkataramana Kini, Devendra Yadav, Fei Wang, Zhen Wen, Jiliang Tang, Hui Liu*
+**An Embarrassingly Simple Graph Heuristic Reveals Shortcut-Solvable Benchmarks for Sequential Recommendation**<br>
+Haoyu Han, Li Ma, **Hanbing Wang**, Bingheng Li, Daochen Zha, Chun How Tan, Huiji Gao, Xin Liu, Stephanie Moyerman, Sanjeev Katariya, Hui Liu, Jiliang Tang.<br>
+NeurIPS 2026.
 
-<div class='paper-box-text' markdown="1">
+**Beyond Fixed Depths and Widths: Optimizing Textual Decoding Tries in LLM-based Generative Recommendation**<br>
+Jingzhe Liu, **Hanbing Wang**, Jiliang Tang, Liam Collins, Tong Zhao, Neil Shah, Mingxuan Ju.<br>
+RecSys 2026.
 
-**Uncovering Selective State Space Model's Capabilities in Lifelong Sequential Recommendation**
+**Rethinking Large Language Model Architectures for Sequential Recommendations**<br>
+**Hanbing Wang**, Xiaorui Liu, Wenqi Fan, Xiangyu Zhao, Venkataramana Kini, Devendra Yadav, Fei Wang, Zhen Wen, Jiliang Tang, Hui Liu.<br>
+AACL 2025.
 
-*Jiyuan Yang, Yuanzi Li, Jingyu Zhao, Hanbing Wang, Muyang Ma, Jun Ma, Zhaochun Ren, Mengqi Zhang, Xin Xin, Zhumin Chen, Pengjie Ren*
+**Graph Enhanced Prompt Learning for Cross Domain Contract Element Extraction**<br>
+Zihan Wang, **Hanbing Wang**, Pengjie Ren, Zhumin Chen, Maarten De Rijke, Zhaochun Ren.<br>
+ACM Transactions on Information Systems (TOIS 2024).
 
-<div class='paper-box-text' markdown="1">
+**Improving Implicit Feedback Based Recommendation through Multi Behavior Alignment**<br>
+Xin Xin, Xiangyuan Liu, **Hanbing Wang**, Pengjie Ren, Zhumin Chen, Jiahuan Lei, Xinlei Shi, Hengliang Luo, Joemon M Jose, Maarten De Rijke, Zhaochun Ren.<br>
+SIGIR 2023.
 
-**On the User Behavior Leakage from Recommender System Exposure - TOIS2023**
+**On the User Behavior Leakage from Recommender System Exposure**<br>
+Xin Xin, Jiyuan Yang, **Hanbing Wang**, Jun Ma, Pengjie Ren, Hengliang Luo, Xinlei Shi, Zhumin Chen, Zhaochun Ren.<br>
+ACM Transactions on Information Systems (TOIS 2023).
 
-*Xin Xin, Jiyuan Yang, Hanbing Wang, Jun Ma, Pengjie Ren, Hengliang Luo, Xinlei Shi, Zhumin Chen, Zhaochun Ren*
+## Research Manuscripts
 
-<!-- **Information**
-- Investigate the problem of user behavior leakage in recommender systems and we propose a
-privacy-protection mechanism to solve the problem correspondingly.  -->
+**Journey-Anchored Multi-Interest Modeling for Travel Search Ranking**<br>
+**Hanbing Wang**, Jingzhe Liu, Haoyu Han, Jiliang Tang, Daochen Zha, Jiwei Yao, Chun How Tan, Xin Liu, Huiji Gao, Sanjeev Katariya, Stephanie Moyerman.
 
-</div>
+**Controllable Goal Alignment in Sequential Recommendation**<br>
+**Hanbing Wang**, Raif Rustamov, Shi Haoran, Zhen Wen, Xiaorui Liu, Jiliang Tang, Hui Liu.
 
-<div class='paper-box-text' markdown="1">
+**Do LLMs Know What’s Trending? Exploring Their Potential for Popularity Prediction in Recommendations**<br>
+**Hanbing Wang**, Kaiqi Yang, Radhika Shenoy, Venkataramana Kini, Zhen Wen, Xiaorui Liu, Jiliang Tang, Hui Liu.
 
-**Improving Implicit Feedback-Based Recommendation through Multi-Behavior Alignment - SIGIR2023**
-
-*Xin Xin, Xiangyuan Liu, Hanbing Wang, Pengjie Ren, Zhumin Chen, Jiahuan Lei, Xinlei Shi, Hengliang Luo, Joemon Jose, Maarten de Rijke and Zhaochun Ren*
-
-</div>
-
-<!-- </div> -->
-<!-- - [Natural Language Processing And Intelligent Search Algorithm Based On Deep Learning Model], Hanbing Wang, **EI Compendex**
-- [Design and Implementation of Personalized Intelligent News Information 
-Retrieval Algorithm Based on Random Forest Algorithm], Hanbing Wang, **EI Compendex** -->
-
-<!-- <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
-<!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
+**Uncovering Selective State Space Model’s Capabilities in Lifelong Sequential Recommendation**<br>
+Jiyuan Yang, Yuanzi Li, Jingyu Zhao, **Hanbing Wang**, Muyang Ma, Jun Ma, Zhaochun Ren, Mengqi Zhang, Xin Xin, Chen Zhumin, Pengjie Ren.
 
 <!-- <span class='anchor' id='project-experience'></span> -->
 
@@ -191,27 +194,14 @@ Haiqiao Hong, **Hanbing Wang**, Qitao Zhao
 <!-- - **Laboratory instrument and equipment management system** includes: React based front-end framework, Springboot based back-end and MySQL Database.  -->
 <!--                -->
 
-# 🎖 Honors and Awards
-- None yet.
-
-<!-- - *2021.10* Third Prize in Mathematical Contest in Modeling. 
-- *2021.10* First prize scholarships in Research Innovation and Aesthetic Education Accomplishment.
-- *2021.08* Second prize in Mathematical Contest in modeling of Shandong University.
-- *2021.05* Third Prize in 2021 National English Competition for college students. 
-- *2020.10* Third Prize in National Undergraduate Electronic Design Contest. 
-- *2020.10* First prize scholarships in Research Innovation and Aesthetic Education Accomplishment.
-- *2020.11* Fifth place in badminton competition of Shandong University.
-- *2020.06* Outstanding Youth Volunteer.  -->
-
 # 📖 Educations
 - *2019.06 - 2023.06*, Bachelor, Shandong University, Qingdao. 
 - *2023.09 - Now*, PhD, Michigan State University, East Lansing. 
 <!-- - *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
-# 💬 Invited Talks
-- None yet.
-
 # 💻 Internships
+- *2025.11 - Now*, Student Researcher, Airbnb Relevance.
+- *2025.05 - 2025.08*, Applied Scientist Intern, Prime Video, Amazon.
 - *2024.05 - 2024.08*, Prime Video, Amazon, Seattle.
 - *2023.05 - 2023.08*, Big Search, Baidu Inc, Beijing.
 - *2021.05 - 2023.07*, Information Retrieval Lab, Shandong University, Qingdao.
