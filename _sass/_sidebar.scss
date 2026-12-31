@@ -92,8 +92,12 @@
   }
 
   img {
+    width: 100%;
     max-width: 175px;
     min-width: 75px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 80% center;
     border-radius: 50%;
 
     @include breakpoint($large) {
