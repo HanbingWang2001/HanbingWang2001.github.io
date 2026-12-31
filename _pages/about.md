@@ -201,7 +201,7 @@ Haiqiao Hong, **Hanbing Wang**, Qitao Zhao
 
 # 💻 Internships
 - *2025.11 - Now*, Student Researcher, Airbnb Relevance.
-- *2025.05 - 2025.08*, Applied Scientist Intern, Prime Video, Amazon.
+- *2025.05 - 2025.08*, Prime Video, Amazon.
 - *2024.05 - 2024.08*, Prime Video, Amazon, Seattle.
 - *2023.05 - 2023.08*, Big Search, Baidu Inc, Beijing.
 - *2021.05 - 2023.07*, Information Retrieval Lab, Shandong University, Qingdao.
