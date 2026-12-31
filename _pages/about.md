@@ -195,8 +195,8 @@ Haiqiao Hong, **Hanbing Wang**, Qitao Zhao
 <!--                -->
 
 # 📖 Educations
-- *2019.06 - 2023.06*, Bachelor, Shandong University, Qingdao. 
-- *2023.09 - Now*, PhD, Michigan State University, East Lansing. 
+- *2023.09 - Now*, PhD, Michigan State University, East Lansing.
+- *2019.06 - 2023.06*, Bachelor, Shandong University, Qingdao.
 <!-- - *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 # 💻 Internships
